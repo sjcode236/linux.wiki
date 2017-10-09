@@ -9,4 +9,5 @@ sdf;lsdkf;
 sa;lfkas;lfd
 
 [puppet236.blogspot.com](puppet236.blogspot.com)
+[linux236.blogspot](linux236.blogspot.com)
 
