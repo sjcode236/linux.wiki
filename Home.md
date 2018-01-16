@@ -1,2 +1,2 @@
-Welcome to the linux wiki! 
+Welcome to the linux wiki!   
 linux notes  
