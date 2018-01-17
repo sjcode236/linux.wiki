@@ -8,3 +8,5 @@ https://www.dezyre.com/apache-spark-tutorial/apache-spark-installation-tutorial
 Learning Spark
 Lightning-Fast Big Data Analysis
 By Matei Zaharia, Holden Karau, Andy Konwinski, Patrick Wendell
+
+http://www.binarytides.com/linux-ss-command/
