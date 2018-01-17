@@ -10,3 +10,6 @@ Lightning-Fast Big Data Analysis
 By Matei Zaharia, Holden Karau, Andy Konwinski, Patrick Wendell
 
 http://www.binarytides.com/linux-ss-command/
+1. List all connections
+The simplest command is to list out all connections.
+$ ss | less
